@@ -2,9 +2,8 @@
 
 Personal portfolio website showcasing my projects, skills, and experience as a Frontend Developer & AI Enthusiast.
 
-**Live Demo:** [my-portfolio-eight-ashen-92.vercel.app](https://my-portfolio-eight-ashen-92.vercel.app)
+**Live Demo:** [Portfolio](https://anzadportfolio.vercel.app)
 
----
 
 ## Overview
 
